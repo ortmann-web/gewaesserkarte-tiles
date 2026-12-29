@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- the CSP the map page needs with the self-hosted basemap; blob: workers for the one-file MapLibre build -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src blob:; base-uri 'none'; form-action 'none'"
+    />
+    <title>Grundkarte Prignitz, Vorschau</title>
+    <link rel="stylesheet" href="../vendor/maplibre-gl.css" />
+    <link rel="stylesheet" href="preview.css" />
+  </head>
+  <body>
+    <div id="map" role="region" aria-label="Grundkarte Prignitz"></div>
+    <p id="status" aria-live="polite"></p>
+    <script src="../vendor/maplibre-gl.js"></script>
+    <script src="basemap.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>
